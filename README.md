@@ -1,8 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5563,100:e6b422&height=220&section=header&text=Muhammad%20Faheem&fontSize=48&fontColor=ffffff&desc=Founder%20%26%20CEO%2C%20Statsware%20Technologies&descSize=20&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://github.com/mfaheem422.png" width="180" alt="Muhammad Faheem" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&color=0B8595&center=true&vCenter=true&width=650&lines=Statistician+%26+Biostatistician;Statistics+Lecturer;Meta-Analysis+%26+Evidence+Synthesis;Machine+Learning+in+Healthcare" alt="Statistician, Biostatistician and Statistics Lecturer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b5563,100:0f2a33&height=90&text=Muhammad%20Faheem&fontSize=40&fontColor=ffffff" width="100%" alt="Muhammad Faheem" />
+
+## Founder & CEO, Statsware Technologies
+### 📊 Statistician · 🧬 Biostatistician · 🎓 Statistics Lecturer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mfaheem422)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=osLrCLIAAAAJ&hl=en)
