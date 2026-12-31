@@ -1,6 +1,3 @@
-Ye code **sirf copy-paste** se chalega, `assets` folder ki zaroorat nahi. `mfaheem422/mfaheem422` ki README mein ✏️ dabayein, purana sab delete karein, ye paste karein aur **Commit changes** karein. Aap ki purani README wali skills bhi shamil kar di hain.
-
-````markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5563,100:e6b422&height=200&section=header&text=Muhammad%20Faheem&fontSize=44&fontColor=ffffff&desc=Founder%20%26%20CEO%2C%20Statsware%20Technologies&descAlignY=58&animation=fadeIn" width="100%" />
@@ -75,4 +72,3 @@ timeline
 📜 Introduction to Data Science · Data Science and ML · Python ka Chilla · R with Aammar · Python Basics · AI & Data Science Mentorship
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5563,100:e6b422&height=100&section=footer" width="100%" />
-````
